@@ -13,7 +13,7 @@ This pulls in:
 - `ovos-utils`, `ovos-bus-client`, `ovos-config`, `ovos-plugin-manager`
 - `langcodes`
 
-Python 3.10 or newer is required.
+Python 3.11 or newer is required.
 
 ## Optional extras
 

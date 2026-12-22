@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1a2](https://github.com/TigreGotico/jurebes/tree/0.4.1a2) (2026-12-22)
+
+[Full Changelog](https://github.com/TigreGotico/jurebes/compare/0.4.1a1...0.4.1a2)
+
+**Merged pull requests:**
+
+- ci: add the informational docs standard check [\#20](https://github.com/TigreGotico/jurebes/pull/20) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.4.1a1](https://github.com/TigreGotico/jurebes/tree/0.4.1a1) (2026-08-13)
 
 [Full Changelog](https://github.com/TigreGotico/jurebes/compare/0.4.0...0.4.1a1)

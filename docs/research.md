@@ -38,7 +38,7 @@ The bundled registry uses a dict literal at `jurebes/baselines.py::BASELINE_SPEC
 
 The search subsystem (`jurebes/search/`) dispatches on a `backend` string to a per-backend `run()` function. To add a backend, write `jurebes/search/<name>.py` that exposes a `run(*, factory, param_space, X, y, backend, scoring, cv, n_iter, seed, n_jobs, verbose) -> dict` function, then add it to the `_BACKENDS` tuple and the dispatch ladder in `search/api.py`. Lazy-import optional dependencies with a clear `ImportError("install jurebes[<extra>] to use the <name> backend")`.
 
-For non-probabilistic estimators (`LinearSVC`, `RidgeClassifier`, `Perceptron`, `PassiveAggressiveClassifier`, `SGDClassifier(loss="hinge")`), wrap with `sklearn.calibration.CalibratedClassifierCV(cv=3)` so `predict_proba` works.
+For non-probabilistic estimators (`LinearSVC`, `RidgeClassifier`, `Perceptron`, `SGDClassifier(loss="hinge")`), wrap with `sklearn.calibration.CalibratedClassifierCV(cv=3)` so `predict_proba` works.
 
 ## Running a benchmark
 

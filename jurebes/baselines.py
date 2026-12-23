@@ -20,7 +20,6 @@ from sklearn.ensemble import (
 )
 from sklearn.linear_model import (
     LogisticRegression,
-    PassiveAggressiveClassifier,
     Perceptron,
     RidgeClassifier,
     SGDClassifier,
@@ -131,7 +130,8 @@ BASELINE_SPECS: Dict[str, Callable[[], Pipeline]] = {
     "linear_svc_char": lambda: _p(tfidf_char(), _cal(LinearSVC())),
     "sgd_log": lambda: _p(tfidf_word(), SGDClassifier(loss="log_loss")),
     "sgd_hinge": lambda: _p(tfidf_word(), _cal(SGDClassifier(loss="hinge"))),
-    "passive_aggressive": lambda: _p(tfidf_word(), _cal(PassiveAggressiveClassifier())),
+    "passive_aggressive": lambda: _p(tfidf_word(), _cal(SGDClassifier(
+        loss="hinge", penalty=None, learning_rate="pa1", eta0=1.0))),
     "perceptron": lambda: _p(tfidf_word(), _cal(Perceptron())),
     "ridge": lambda: _p(tfidf_word(), _cal(RidgeClassifier())),
     # ── kernel / non-linear ────────────────────────────────────────
@@ -161,10 +161,10 @@ BASELINE_SPECS: Dict[str, Callable[[], Pipeline]] = {
     # ── extra naive bayes ──────────────────────────────────────────
     "complement_nb_count": lambda: _p(count_word(), ComplementNB()),
     # ── penalty / loss sweeps ──────────────────────────────────────
-    "logreg_l1": lambda: _p(tfidf_word(), LogisticRegression(penalty="l1", solver="saga", max_iter=2000)),
+    "logreg_l1": lambda: _p(tfidf_word(), LogisticRegression(l1_ratio=1, solver="saga", max_iter=2000)),
     "logreg_elasticnet": lambda: _p(
         tfidf_word(),
-        LogisticRegression(penalty="elasticnet", solver="saga", l1_ratio=0.5, max_iter=2000),
+        LogisticRegression(solver="saga", l1_ratio=0.5, max_iter=2000),
     ),
     "linear_svc_hinge": lambda: _p(tfidf_word(), _cal(LinearSVC(loss="hinge"))),
     "sgd_modified_huber": lambda: _p(tfidf_word(), SGDClassifier(loss="modified_huber")),

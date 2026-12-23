@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.2a2](https://github.com/TigreGotico/jurebes/tree/0.4.2a2) (2026-12-23)
+
+[Full Changelog](https://github.com/TigreGotico/jurebes/compare/0.4.2a1...0.4.2a2)
+
+**Merged pull requests:**
+
+- chore: drop langcodes, which no module imports [\#26](https://github.com/TigreGotico/jurebes/pull/26) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.4.2a1](https://github.com/TigreGotico/jurebes/tree/0.4.2a1) (2026-12-23)
 
 [Full Changelog](https://github.com/TigreGotico/jurebes/compare/0.4.1a2...0.4.2a1)

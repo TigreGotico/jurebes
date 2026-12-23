@@ -6,7 +6,7 @@ Some classifiers are intrinsically binary (linear SVM in its classical form, van
 
 Some classifiers handle $K$ classes directly:
 
-- **Logistic regression** with softmax (sklearn's `multi_class="multinomial"`, default for solver `lbfgs`).
+- **Logistic regression** with softmax (the default for more than two classes).
 - **Multinomial / Bernoulli / Complement naive Bayes**.
 - **Decision trees and tree ensembles**.
 - **MLP** with $K$ output units and softmax.

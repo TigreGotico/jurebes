@@ -17,7 +17,7 @@ A pragmatic recipe: set `seed=0` everywhere during development; vary it to estim
 scikit-learn does not guarantee bit-identical outputs across versions. Pin the working version:
 
 ```
-scikit-learn==1.10.0
+scikit-learn==1.9.1
 ```
 
 joblib pickles are version-sensitive (see [saving-and-loading.md](saving-and-loading.md)). The `_jurebes_version` tag stored alongside models helps diagnose drift after upgrade.

@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.2a1](https://github.com/TigreGotico/jurebes/tree/0.4.2a1) (2026-12-23)
+
+[Full Changelog](https://github.com/TigreGotico/jurebes/compare/0.4.1a2...0.4.2a1)
+
+**Merged pull requests:**
+
+- fix: work with scikit-learn 1.10, and run CI again [\#23](https://github.com/TigreGotico/jurebes/pull/23) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.4.1a2](https://github.com/TigreGotico/jurebes/tree/0.4.1a2) (2026-12-22)
 
 [Full Changelog](https://github.com/TigreGotico/jurebes/compare/0.4.1a1...0.4.1a2)

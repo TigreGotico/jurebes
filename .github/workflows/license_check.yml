@@ -3,11 +3,24 @@ name: License Check
 on:
   pull_request:
     branches: [dev]
+    paths:
+      - 'pyproject.toml'
+      - 'setup.py'
+      - 'setup.cfg'
+      - 'requirements*.txt'
+      - 'requirements/**'
+      - 'MANIFEST.in'
+      - '**/LICENSE*'
+      - '**/LICENCE*'
+      - '**/NOTICE*'
+      - '**/COPYING*'
+      - '.github/workflows/license_check.yml'
   workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 
 jobs:
   license_check:
     uses: OpenVoiceOS/gh-automations/.github/workflows/license-check.yml@dev
-    secrets:
-      PYPI_TOKEN: ${{ secrets.PYPI_TOKEN }}
-      MATRIX_TOKEN: ${{ secrets.MATRIX_TOKEN }}

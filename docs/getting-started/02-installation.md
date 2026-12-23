@@ -8,12 +8,12 @@ pip install jurebes
 
 This pulls in:
 
-- `scikit-learn>=1.4`
+- `scikit-learn>=1.9`
 - `joblib`
 - `ovos-utils`, `ovos-bus-client`, `ovos-config`, `ovos-plugin-manager`
 - `langcodes`
 
-Python 3.10 or newer is required.
+Python 3.11 or newer is required.
 
 ## Optional extras
 

@@ -24,7 +24,7 @@ Now `BASELINES.build("my_logreg")` returns a freshly-constructed pipeline and `B
 
 ## Calibration wrap pattern
 
-Non-probabilistic estimators (`LinearSVC`, `RidgeClassifier`, hinge-loss `SGDClassifier`, `Perceptron`, `PassiveAggressiveClassifier`) lack `predict_proba`. To match the rest of the registry's behaviour, wrap with `CalibratedClassifierCV(cv=3)`:
+Non-probabilistic estimators (`LinearSVC`, `RidgeClassifier`, hinge-loss `SGDClassifier`, `Perceptron`) lack `predict_proba`. To match the rest of the registry's behaviour, wrap with `CalibratedClassifierCV(cv=3)`:
 
 ```python
 from sklearn.calibration import CalibratedClassifierCV

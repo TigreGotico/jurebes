@@ -8,10 +8,10 @@ dynamic = ["version"]
 description = "Classical-ML intent classification research framework"
 readme = "README.md"
 license = { text = "Apache-2.0" }
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [{ name = "JarbasAI", email = "jarbasai@mailfence.com" }]
 dependencies = [
-    "scikit-learn>=1.4",
+    "scikit-learn>=1.9",
     "joblib",
     "ovos-utils",
     "ovos-spec-tools",

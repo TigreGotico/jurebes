@@ -18,7 +18,6 @@ dependencies = [
     "ovos-bus-client",
     "ovos-config",
     "ovos-plugin-manager",
-    "langcodes",
 ]
 
 [project.optional-dependencies]

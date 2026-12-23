@@ -10,8 +10,7 @@ This pulls in:
 
 - `scikit-learn>=1.9`
 - `joblib`
-- `ovos-utils`, `ovos-bus-client`, `ovos-config`, `ovos-plugin-manager`
-- `langcodes`
+- `ovos-utils`, `ovos-bus-client`, `ovos-config`, `ovos-plugin-manager`, `ovos-spec-tools`
 
 Python 3.11 or newer is required.
 

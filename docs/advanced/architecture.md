@@ -111,7 +111,7 @@ After `save(path)` all of the above are pickled to a single joblib payload along
 
 ## Dependency policy
 
-- **Hard dependencies** (always installed): scikit-learn, joblib, ovos-utils, ovos-bus-client, ovos-config, ovos-plugin-manager, langcodes.
+- **Hard dependencies** (always installed): scikit-learn, joblib, ovos-utils, ovos-bus-client, ovos-config, ovos-plugin-manager, ovos-spec-tools.
 - **Optional dependencies** (extras): `datasets` (HF), `scikit-optimize` (Bayes search), `sklearn-genetic-opt` (genetic search), `matplotlib` (CD plots), `ovoscope` + `ovos-core` (e2e tests).
 - The core module never imports from an optional dependency at module-import time. Optional imports happen *inside* the function that needs them, with a clear `ImportError("install jurebes[<extra>] to use ...")` message.
 

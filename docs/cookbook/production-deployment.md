@@ -102,7 +102,7 @@ This shape bypasses the bus-driven training entirely. Useful when:
 Pin both jurebes and scikit-learn in production:
 
 ```
-scikit-learn==1.4.2
+scikit-learn==1.9.1
 jurebes==<version-from-development>
 ```
 

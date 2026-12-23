@@ -54,7 +54,7 @@ clf = IntentClassifier(Pipeline([
 ]))
 ```
 
-`class_weight="balanced"` is supported by `LogisticRegression`, `LinearSVC`, `SVC`, `RidgeClassifier`, `Perceptron`, `PassiveAggressiveClassifier`, `SGDClassifier`, `DecisionTreeClassifier`, `RandomForestClassifier`, `ExtraTreesClassifier`. It is *not* supported by the naive-Bayes family or by `HistGradientBoostingClassifier`.
+`class_weight="balanced"` is supported by `LogisticRegression`, `LinearSVC`, `SVC`, `RidgeClassifier`, `Perceptron`, `SGDClassifier`, `DecisionTreeClassifier`, `RandomForestClassifier`, `ExtraTreesClassifier`. It is *not* supported by the naive-Bayes family or by `HistGradientBoostingClassifier`.
 
 ## Complement Naive Bayes
 

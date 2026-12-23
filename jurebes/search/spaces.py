@@ -61,7 +61,8 @@ _SPACES: Dict[str, Dict[str, Any]] = {
     "linear_svc_hinge": _merge(_TFIDF_FEAT, {"clf__estimator__C": [0.1, 0.5, 1.0, 2.0]}),
     "ridge":            _merge(_TFIDF_FEAT, {"clf__estimator__alpha": [0.1, 1.0, 10.0]}),
     "perceptron":       _merge(_TFIDF_FEAT, {"clf__estimator__alpha": [1e-5, 1e-4, 1e-3]}),
-    "passive_aggressive": _merge(_TFIDF_FEAT, {"clf__estimator__C": [0.1, 0.5, 1.0, 2.0]}),
+    # eta0 is the parameter C of the passive-aggressive algorithm.
+    "passive_aggressive": _merge(_TFIDF_FEAT, {"clf__estimator__eta0": [0.1, 0.5, 1.0, 2.0]}),
 
     # ── online ─────────────────────────────────────────────────────
     "sgd_log":            _merge(_TFIDF_FEAT, {"clf__alpha": [1e-5, 1e-4, 1e-3, 1e-2]}),

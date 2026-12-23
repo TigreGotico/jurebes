@@ -34,15 +34,15 @@ The CLI's `--baselines` flag accepts comma-separated selectors and de-duplicates
 | `complement_nb_count` | `count_word` | `ComplementNB` | naive_bayes |
 | `logreg` | `tfidf_word` | `LogisticRegression(max_iter=1000)` | linear |
 | `logreg_char` | `tfidf_char` | `LogisticRegression(max_iter=1000)` | linear |
-| `logreg_l1` | `tfidf_word` | `LogisticRegression(penalty="l1", solver="saga")` | linear |
-| `logreg_elasticnet` | `tfidf_word` | `LogisticRegression(penalty="elasticnet", solver="saga", l1_ratio=0.5)` | linear |
+| `logreg_l1` | `tfidf_word` | `LogisticRegression(l1_ratio=1, solver="saga")` | linear |
+| `logreg_elasticnet` | `tfidf_word` | `LogisticRegression(solver="saga", l1_ratio=0.5)` | linear |
 | `linear_svc` | `tfidf_word` | calibrated `LinearSVC` | linear |
 | `linear_svc_char` | `tfidf_char` | calibrated `LinearSVC` | linear |
 | `linear_svc_hinge` | `tfidf_word` | calibrated `LinearSVC(loss="hinge")` | linear |
 | `sgd_log` | `tfidf_word` | `SGDClassifier(loss="log_loss")` | linear, online |
 | `sgd_hinge` | `tfidf_word` | calibrated `SGDClassifier(loss="hinge")` | linear, online |
 | `sgd_modified_huber` | `tfidf_word` | `SGDClassifier(loss="modified_huber")` | linear, online |
-| `passive_aggressive` | `tfidf_word` | calibrated `PassiveAggressiveClassifier` | linear |
+| `passive_aggressive` | `tfidf_word` | calibrated `SGDClassifier(loss="hinge", penalty=None, learning_rate="pa1")` | linear |
 | `perceptron` | `tfidf_word` | calibrated `Perceptron` | linear |
 | `ridge` | `tfidf_word` | calibrated `RidgeClassifier` | linear |
 | `hashing_sgd_log` | `hashing_word` | `SGDClassifier(loss="log_loss")` | linear, online |
